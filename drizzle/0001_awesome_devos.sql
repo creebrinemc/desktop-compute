@@ -1,0 +1,2 @@
+CREATE INDEX `agent_requests_status_priority_idx` ON `agent_requests` (`status`,`priority`,`created_at`);--> statement-breakpoint
+CREATE INDEX `agent_requests_agent_id_idx` ON `agent_requests` (`agent_id`);

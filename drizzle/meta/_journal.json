@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1798209632401,
+      "tag": "0000_useful_robbie_robertson",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1798210323791,
+      "tag": "0001_awesome_devos",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "6",
+      "when": 1798213791184,
+      "tag": "0002_plain_next_avengers",
+      "breakpoints": true
+    }
+  ]
+}
